@@ -1,0 +1,21 @@
+
+.main_header{
+    width: 100%;
+    background-color: $color-primary;
+    
+    .main_header_navigation{
+        width: $width-content;
+        margin: 0 auto;
+        padding: 20px;
+        background-color: $color-primary;
+
+        a{
+            color: #fff;
+            padding: 12px;
+
+            &:hover{
+                color: #f90;
+            }
+        }
+    }
+}
